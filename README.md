@@ -12,6 +12,10 @@ I'm a developer who enjoys building software, exploring new technologies, and tu
 - ⚙️ Exploring new technologies and development tools
 - 🚀 Always learning, building, and improving<br>
 
+<div align="center">
+    <img width="100%" src="src/car2.png"/>
+</div><br>
+
 ---
 <p align="center">
   <i>"Building things, breaking things, and learning along the way."</i>
