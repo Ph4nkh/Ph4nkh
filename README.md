@@ -17,4 +17,3 @@ I'm a developer who enjoys building software, exploring new technologies, and tu
 <p align="center">
   <i>"Building things, breaking things, and learning along the way."</i>
 </p>
----
