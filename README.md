@@ -2,4 +2,6 @@
     <img width="100%" src="src/car4.png"/>
 </div>
 
-casual developer / programmer who learns python more often than going outside
+<p align="center">
+  <i>"Building things, breaking things, and learning along the way."</i>
+</p>
