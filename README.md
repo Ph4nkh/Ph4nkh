@@ -10,7 +10,7 @@ I'm a developer who enjoys building software, exploring new technologies, and tu
 - 🐍 Mainly working with Python
 - 💻 Interested in software development and automation
 - ⚙️ Exploring new technologies and development tools
-- 🚀 Always learning, building, and improving
+- 🚀 Always learning, building, and improving<br>
 
 ---
 <p align="center">
