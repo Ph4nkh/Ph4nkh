@@ -14,7 +14,7 @@ I'm a developer who enjoys building software, exploring new technologies, and tu
 
 <div align="center">
     <img width="100%" src="src/car2.png"/>
-</div><br>
+</div>
 
 ---
 <p align="center">
