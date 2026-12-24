@@ -2,7 +2,7 @@
     <img width="100%" src="src/car4.png"/>
 </div>
 
-Hey, I'm ph4nk 👋
+Hey, I'm ph4nk 👋<br>
 Programmer • Developer • Python Enthusiast
 
 I'm a developer who enjoys building software, exploring new technologies, and turning ideas into working projects.
