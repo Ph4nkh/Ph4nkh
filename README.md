@@ -1,8 +1,7 @@
 <div align="center">
     <img width="100%" src="src/car4.png"/>
-</div>
+</div><br>
 
----
 Hey, I'm ph4nk<br>
 Programmer • Developer • Python Enthusiast
 
